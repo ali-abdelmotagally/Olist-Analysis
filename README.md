@@ -111,3 +111,14 @@ The notebook currently works with eight tables:
 Olist Brazilian E-Commerce Public Dataset.
 
 Source: [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+
+## Power BI Dashboard
+
+![Dashboard overview](Dashboard_screenshots/overview.png)
+
+![Sales analysis](Dashboard_screenshots/sales.png)
+
+![Demographics analysis](Dashboard_screenshots/demographics.png)
+
+![Ratings analysis](Dashboard_screenshots/ratings.png)
